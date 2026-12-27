@@ -1,0 +1,16 @@
+{
+  "name": "Vittini Hauling",
+  "short_name": "Vittini Hauling",
+  "description": "Junk removal in York, PA",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fbf8f3",
+  "theme_color": "#1e4a38",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
