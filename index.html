@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{seoTitle}}</title>
+    <meta name="description" content="{{seoDescription}}" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="{{businessName}}" />
+    <meta name="geo.region" content="US-PA" />
+    <meta name="geo.placename" content="{{city}}, {{stateName}}" />
+    <meta name="geo.position" content="39.9626;-76.7277" />
+    <meta name="ICBM" content="39.9626, -76.7277" />
+    <link rel="canonical" href="{{siteUrl}}/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{businessName}}" />
+    <meta property="og:title" content="{{seoTitle}}" />
+    <meta property="og:description" content="{{seoDescription}}" />
+    <meta property="og:url" content="{{siteUrl}}/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content="{{siteUrl}}/og-image.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{seoTitle}}" />
+    <meta name="twitter:description" content="{{seoDescription}}" />
+    <meta name="twitter:image" content="{{siteUrl}}/og-image.svg" />
+
+    <meta name="theme-color" content="#1e4a38" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,560;9..144,650&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="application/ld+json">
+      {{jsonLd}}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="{{businessName}} home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="40" height="40">
+              <rect width="40" height="40" rx="10" fill="#1e4a38" />
+              <path
+                d="M8 24.5h16.2l3.3-6.2H31l2.2 4.1V28H8v-3.5Z"
+                fill="#f4efe6"
+              />
+              <circle cx="13.2" cy="28.4" r="2.3" fill="#d9772c" />
+              <circle cx="27.4" cy="28.4" r="2.3" fill="#d9772c" />
+              <path d="M11 18.2h9.4v5.2H11z" fill="#d9772c" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>{{businessName}}</strong>
+            <small>York, {{state}}</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-nav-toggle
+        >
+          <span class="sr-only">Menu</span>
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a href="#services">Services</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#service-area">Service area</a>
+          <a href="#faq">FAQ</a>
+          <a class="nav-quote" href="#quote">Request a quote</a>
+          <a class="nav-call" href="tel:{{phoneTel}}">Call {{phoneDisplay}}</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Junk removal in {{city}}, {{state}} {{zip}}</p>
+            <h1>Clear the clutter. We’ll haul it away.</h1>
+            <p class="lede">
+              {{businessName}} helps people in {{city}} and nearby towns get rid
+              of furniture, appliances, cleanout loads, and debris. Tell us what
+              needs to go, and we’ll follow up with next steps.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#quote">Request a quote</a>
+              <a class="btn btn-secondary" href="tel:{{phoneTel}}"
+                >Call {{phoneDisplay}}</a
+              >
+            </div>
+            <ul class="hero-points">
+              <li>Serving {{city}} and nearby communities</li>
+              <li>Quote based on the items you describe</li>
+              <li>A simple way to start a cleanout</li>
+            </ul>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 520 420" role="img">
+              <rect width="520" height="420" rx="28" fill="#e7efe8" />
+              <circle cx="428" cy="72" r="42" fill="#f3d2b0" />
+              <path
+                d="M0 268c78-34 140-16 198 8 64 26 122 16 178-10 46-22 92-16 144 8v146H0V268Z"
+                fill="#c9d9cc"
+              />
+              <path
+                d="M0 318c90-26 154-6 216 12 68 20 126 8 184-14 42-16 78-10 120 8v96H0v-102Z"
+                fill="#1e4a38"
+              />
+              <g transform="translate(70 132)">
+                <rect x="22" y="86" width="248" height="74" rx="12" fill="#f7f1e6" />
+                <path d="M270 102h58l30 36v22H270V102Z" fill="#f7f1e6" />
+                <rect x="288" y="114" width="40" height="26" rx="4" fill="#d7e4ea" />
+                <rect x="40" y="102" width="68" height="40" rx="6" fill="#d9772c" />
+                <rect x="120" y="110" width="52" height="32" rx="6" fill="#1e4a38" />
+                <circle cx="80" cy="168" r="22" fill="#1c241c" />
+                <circle cx="80" cy="168" r="10" fill="#f4efe6" />
+                <circle cx="292" cy="168" r="22" fill="#1c241c" />
+                <circle cx="292" cy="168" r="10" fill="#f4efe6" />
+              </g>
+              <g transform="translate(92 78)">
+                <rect x="0" y="26" width="74" height="54" rx="6" fill="#c9844a" />
+                <rect x="10" y="8" width="54" height="22" rx="4" fill="#e0a36a" />
+                <rect x="88" y="38" width="60" height="42" rx="6" fill="#8aa392" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">What we haul</p>
+            <h2>Common junk removal jobs</h2>
+            <p>
+              From a single bulky item to a full cleanout, start with a quote
+              request and a short description of what you need gone.
+            </p>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 10h16v9H4zM7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>Furniture</h3>
+              <p>Couches, mattresses, tables, dressers, and other bulky household pieces.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7h6M9 11h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>Appliances</h3>
+              <p>Washers, dryers, refrigerators, and other large appliances that are ready to leave.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11H4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              </div>
+              <h3>Garage and basement cleanouts</h3>
+              <p>Clear stored clutter, leftover household items, and packed corners so the space is usable again.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 20V8l7-4 7 4v12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 20v-5h6v5M9 11h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>Estate cleanouts</h3>
+              <p>Help clearing a home when furniture, household goods, and leftover items need to be hauled away.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21V11M12 11c-4 0-7-2.5-7-6 4 0 7 2 7 6Zm0 0c4 0 7-2.5 7-6-4 0-7 2-7 6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Yard debris</h3>
+              <p>Bagged or piled yard waste, branches, and outdoor clutter from cleanup projects.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 18h16M6 18V9l6-4 6 4v9M9 18v-4h6v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Construction debris</h3>
+              <p>Leftover material from small renovation or repair jobs, ready for pickup and haul away.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="how-it-works">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Simple process</p>
+            <h2>How it works</h2>
+            <p>Three steps from “this needs to go” to a clearer space.</p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="step-num">1</span>
+              <h3>Request a quote</h3>
+              <p>Share your name, contact details, ZIP, a description of the items, and a preferred date.</p>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <h3>We follow up</h3>
+              <p>We’ll use the details you send to confirm the job and talk through timing.</p>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <h3>We haul it away</h3>
+              <p>Once the plan is set, we load the items and leave the space clearer than we found it.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="service-area">
+        <div class="wrap area-grid">
+          <div>
+            <p class="eyebrow">Where we work</p>
+            <h2>Serving {{city}} and nearby towns</h2>
+            <p>
+              {{businessName}} serves {{city}}, {{stateName}} {{zip}} and nearby
+              towns, including {{nearbyTowns}}. If you are close by and do not
+              see your town listed, send a quote request with your ZIP and we
+              will let you know.
+            </p>
+            <a class="btn btn-primary" href="#quote">Check your area with a quote</a>
+          </div>
+          <div class="area-panel">
+            <p class="area-home">
+              <strong>{{city}}, {{state}}</strong>
+              <span>ZIP {{zip}}</span>
+            </p>
+            <ul class="town-list" data-town-list>
+              <!-- Filled from site.config.js -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="faq">
+        <div class="wrap faq-wrap">
+          <div class="section-head">
+            <p class="eyebrow">Questions</p>
+            <h2>FAQ</h2>
+            <p>Short answers before you send a quote request.</p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>What areas do you serve?</summary>
+              <p>
+                We serve {{city}}, {{state}} {{zip}} and nearby towns including
+                {{nearbyTowns}}. Include your ZIP in the quote form if you are
+                just outside that list.
+              </p>
+            </details>
+            <details>
+              <summary>What can I ask you to haul?</summary>
+              <p>
+                Common jobs include furniture, appliances, garage and basement
+                cleanouts, estate cleanouts, yard debris, and construction
+                debris. Describe the items in your quote request so we can
+                confirm the job.
+              </p>
+            </details>
+            <details>
+              <summary>How do I get a price?</summary>
+              <p>
+                Pricing depends on the items and the job. Send a quote request
+                with a description of what needs to go, and we will follow up
+                with details. Prices are not listed on this website.
+              </p>
+            </details>
+            <details>
+              <summary>What happens after I submit the form?</summary>
+              <p>
+                We use the contact information you share to follow up about the
+                request. You can also call {{phoneDisplay}} or email
+                <a href="mailto:{{email}}">{{email}}</a>.
+              </p>
+            </details>
+            <details>
+              <summary>When can you come?</summary>
+              <p>
+                Share a preferred date on the quote form. We’ll confirm timing
+                when we follow up. Current hours: {{hours}}.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section quote-section" id="quote">
+        <div class="wrap quote-grid">
+          <div class="quote-copy">
+            <p class="eyebrow">Get started</p>
+            <h2>Request a quote</h2>
+            <p>
+              Tell us what you need hauled in {{city}} or a nearby town. The
+              more detail you share about the items, the easier it is to follow
+              up.
+            </p>
+            <dl class="contact-card">
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:{{phoneTel}}">{{phoneDisplay}}</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:{{email}}">{{email}}</a></dd>
+              </div>
+              <div>
+                <dt>Hours</dt>
+                <dd>{{hours}}</dd>
+              </div>
+              <div>
+                <dt>Service area</dt>
+                <dd>{{city}}, {{state}} {{zip}} and nearby towns</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="quote-form" data-quote-form novalidate>
+            <div class="form-row">
+              <label>
+                Name
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                Phone
+                <input type="tel" name="phone" autocomplete="tel" required />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Email
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label>
+                ZIP
+                <input
+                  type="text"
+                  name="zip"
+                  inputmode="numeric"
+                  autocomplete="postal-code"
+                  maxlength="10"
+                  required
+                />
+              </label>
+            </div>
+            <label>
+              Description of items
+              <textarea
+                name="description"
+                rows="5"
+                required
+                placeholder="Example: queen mattress, two dressers, and bagged garage clutter"
+              ></textarea>
+            </label>
+            <label>
+              Preferred date
+              <input type="date" name="preferredDate" />
+              <span class="hint">Optional. We’ll confirm timing when we follow up.</span>
+            </label>
+            <label class="hp" aria-hidden="true">
+              Company
+              <input type="text" name="company" tabindex="-1" autocomplete="off" />
+            </label>
+            <p class="form-error" data-form-error hidden></p>
+            <button class="btn btn-primary btn-block" type="submit">
+              Send quote request
+            </button>
+            <p class="form-note" data-form-note>
+              We’ll follow up using the contact details you share. You can also
+              call or email if that’s easier.
+            </p>
+          </form>
+
+          <div class="quote-success" data-quote-success hidden>
+            <h3>Quote request ready</h3>
+            <p data-success-copy></p>
+            <dl class="success-summary" data-success-summary></dl>
+            <div class="success-actions">
+              <a class="btn btn-primary" data-mailto-link href="#">Email this request</a>
+              <a class="btn btn-secondary" href="tel:{{phoneTel}}">Call {{phoneDisplay}}</a>
+            </div>
+            <button class="text-button" type="button" data-reset-form>
+              Send another request
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="footer-brand">{{businessName}}</p>
+          <p>{{tagline}}</p>
+        </div>
+        <div>
+          <p class="footer-label">Contact</p>
+          <p><a href="tel:{{phoneTel}}">{{phoneDisplay}}</a></p>
+          <p><a href="mailto:{{email}}">{{email}}</a></p>
+          <p>{{hours}}</p>
+        </div>
+        <div>
+          <p class="footer-label">Service area</p>
+          <p>{{city}}, {{state}} {{zip}}</p>
+          <p>{{nearbyTowns}}</p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>© {{year}} {{businessName}}. Junk removal in {{city}}, {{state}}.</p>
+      </div>
+    </footer>
+
+    <div class="mobile-cta" data-mobile-cta>
+      <a class="btn btn-secondary" href="tel:{{phoneTel}}">Call</a>
+      <a class="btn btn-primary" href="#quote">Request a quote</a>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
